@@ -1,0 +1,11 @@
+{
+  "name": "contador-vercel-ready",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "vercel dev --listen 3000"
+  },
+  "dependencies": {
+    "@google/genai": "",
+    "p-retry": "^5.0.0"
+  }
+}
